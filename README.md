@@ -262,7 +262,7 @@ output "tags_api" {
 ### Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0 |
 
 ### Modules
@@ -276,7 +276,7 @@ No resources.
 ### Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_application"></a> [application](#input\_application) | n/a | `string` | `null` | no |
 | <a name="input_attributes"></a> [attributes](#input\_attributes) | Extra name\_prefix segments, in order (e.g. a region abbreviation like "euc1"). | `list(string)` | `null` | no |
 | <a name="input_context"></a> [context](#input\_context) | Bundle of shared settings from a previous call's `context` output. Lets you set namespace/environment/owner/tag\_prefix/origin\_source/origin\_version once in a "base" call, then reuse them across many per-resource calls that only need to pass `context` + `name`. Any variable set explicitly below always overrides the matching value in `context`. | `any` | `null` | no |
@@ -303,7 +303,7 @@ No resources.
 ### Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_computed_name"></a> [computed\_name](#output\_computed\_name) | name\_prefix + var.name, without any AWS-generated suffix. Null if var.name was not given. |
 | <a name="output_context"></a> [context](#output\_context) | Bundle of every shared, stack-wide setting (namespace, environment, owner, tag\_prefix, origin\_source, origin\_version, ...) from this call - pass straight into a later call's `context` input to avoid repeating them per resource. |
 | <a name="output_name_prefix"></a> [name\_prefix](#output\_name\_prefix) | namespace-environment-attributes-, ready to concatenate with the caller's own resource name. |
